@@ -13,6 +13,8 @@
         rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
     <link href="css/nav.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="/img/bob.svg">
+
 </head>
 
 <body>
@@ -20,18 +22,32 @@
     <header>
         <!-- the header shows logo and page title-->
         <nav class="navbar">
-            <div class="logo"> 
-                <img src="img/bob.svg" alt="Blue origami logo">
-                <h1>Web Dev I</h1>
+            <div class="navbar-top">
+                <div class="logo">
+                    <img src="img/bob.svg" alt="Monogram logo of the letters AJK">
+                    <h1>Web Dev I</h1>
+                </div>
+                <details class="nav-menu">
+                    <summary class="menu-toggle" aria-label="Toggle navigation menu">
+                        <img src="img/burger-menu.svg" alt="">
+                    </summary>
+                    <div class="navbar-links">
+                        <ul>
+                            <li><a href="#bio">Bio</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#lit">Blog</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </details>
             </div>
-            <div class="navbar-links">
+            <div class="navbar-links desktop-links">
                 <ul>
                     <li><a href="#bio">Bio</a></li>
                     <li><a href="#gallery">Gallery</a></li>
                     <li><a href="#lit">Blog</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-
             </div>
         </nav>
     </header>
@@ -54,10 +70,10 @@
             </h2>
             <div>
                 <p>I want to be...</p>
-                <p>Able to explore the world!</p>
+                <p>Able to explore the world, and live my life free from constraints.</p>
                 <p>In my free time, I like to...</p>
-                <p>Play video games and chat with my friends.</p>
-                <p>I hope to make peoples days just a little brighter!</p>
+                <p>Play video games and chat with my friends, solving</p>
+                <p>I hope to make peoples days just a little brighter, and enjoy living life to the fullest!</p>
             </div>
         </section>
 
@@ -66,11 +82,12 @@
                 Hobbies:
             </h2>
             <ul>
-                <li>Video Games</li>
-                <li>Animals</li>
-                <li>Relaxing</li>
-                <li>Hanging out with friends</li>
-                <li>etc.</li>
+                <li>I enjoy playing video games and chatting with friends online.</li>
+                <li>I love playing with animals and my pets, they make my day brighter.</li>
+                <li>Just realaxing on days off, allowing myself to unwind after a busy week.</li>
+                <li>Hanging out with friends, goofing around and just generally having fun.</li>
+                <li>Solving puzzles and ARGs, especially those that require teamwork and an overarching theme, like in
+                    the game TUNIC</li>
             </ul>
         </section>
 
@@ -104,35 +121,47 @@
             <figcaption>A video demonstrating my previous website.</figcaption>
         </section>
         <article id="lit">
-            <h2>Excerpt from 'Frankenstein'</h2>
+            <h2>Image Hover Effects - What to Know</h2>
 
             <div>
 
-                <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most
-                    beautiful season; never did the fields bestow a more plentiful harvest or the vines yield a more
-                    luxuriant vintage, but my eyes were insensible to the charms of nature. And the same feelings which
-                    made me neglect the scenes around me caused me also to forget those friends who were so many miles
-                    absent.</p>
+                <p> Image hover effects in CSS let you create a more interactive experience when users move their cursor
+                    over images.
+                    It also allows your website to have a more polished feel, and can be used to highlight important
+                    information or
+                    create a more engaging user experience. In this article, we will explore the different types of
+                    image hover effects,
+                    how to implement them using CSS, and some best practices to keep in mind.</p>
 
-                <p>The moon had disappeared from the night, and again, with a lessened form, showed itself, while I
-                    still remained in the forest. My sensations had by this time become distinct, and my mind received
-                    every day additional ideas. My eyes became accustomed to the light and to perceive objects in their
-                    right forms; I distinguished the insect from the herb, and by degrees, one herb from another.</p>
 
-                <p>I passed the summer thus engaged in my laboratory. The leaves of that year had withered before my
-                    work drew near to a close, and now every day showed me more plainly how well I had succeeded. But my
-                    enthusiasm was checked by my anxiety, and I appeared rather like one doomed by slavery to toil in
-                    the mines, or any other unwholesome trade than an artist occupied by his favourite employment.</p>
+                <p>The actual way that image hover effects are implemented is rather simple. You can use filters to
+                    change
+                    the appearance of an image by default, then adjust the filters when it is hovered over. This can
+                    give
+                    the image a more dynamic look, enhancing the user experience. </p>
 
-                <p>It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety
-                    that almost amounted to agony, I collected the instruments of life around me, that I might infuse a
-                    spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the
-                    rain pattered dismally against the panes, and my candle was nearly burnt out.</p>
+                <p>On the more technical side, this is achieved through CSS pseudo-classes like :hover and CSS
+                    properties
+                    like filter, which only apply the CSS code to an element that the cursor is currently hovering over.
+                    Something important to keep in mind when it comes to hover effects is that they do not work on all
+                    devices, particularly mobile
+                    devices will not respond to hover events, as the hover pseudo-class needs a graphical input device.
+                </p>
 
-                <p>We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the
-                    rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the
-                    whole of this wretched mockery of justice I suffered living torture. It was to be decided whether
-                    the result of my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
+                <p>You can find an example as to how this works in the code snippet below. This code snippet is from Codepen, 
+                    a code sharing platform that allows users to share and test code snippets. The code below is a codepen created by Naoya,
+                    which demonstrates many different type of image hover effects.
+                </p>
+
+                <p>Sources: https://stackoverflow.com/questions/2427447/does-css-hover-work-on-mobile-devices, https://codepen.io/nxworld/pen/ZYNOBZ, https://www.w3schools.com/css/css3_images_hover.asp 
+
+                </p>
+                <p><p class="codepen" data-height="300" data-pen-title="Demo: CSS image hover effects" data-default-tab="html,result" data-slug-hash="ZYNOBZ" data-user="nxworld" style="height: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
+  <span>See the Pen <a href="https://codepen.io/nxworld/pen/ZYNOBZ">
+  Demo: CSS image hover effects</a> by Naoya (<a href="https://codepen.io/nxworld">@nxworld</a>)
+  on <a href="https://codepen.io">CodePen</a>.</span>
+</p>
+<script async src="https://public.codepenassets.com/embed/index.js"></script></p>
 
             </div>
         </article>

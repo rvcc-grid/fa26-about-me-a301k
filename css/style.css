@@ -54,7 +54,8 @@ footer {
 }
 
 #hobbies ul li {
-    font-family: 'Lucida Sans ';
+    font-family: "Oswald";
+    text-align: center;
 }
 
 section#hobbies {
@@ -77,11 +78,29 @@ section#hobbies {
     text-align: center;
 }
 
+/* Hover effect for gallery img */
+
+#gallery figure img {
+    -webkit-filter: grayscale(100%);
+	filter: grayscale(100%);
+	-webkit-transition: .3s ease-in-out;
+	transition: .3s ease-in-out;
+}
+
+#gallery figure:hover img {
+	-webkit-filter: grayscale(0);
+	filter: grayscale(0);
+}
+
 #lit {
     padding: 5px;
     border: 2px dotted red;
     margin: 0 auto;
     max-width: 100%;
+}
+
+#lit div > p:first-child {
+    margin-top: 0;
 }
 
 iframe {
@@ -95,7 +114,7 @@ iframe {
     justify-content: center;
     align-items: center;
     font-size: 2rem;
-    font-family: 'Lucida Sans ';
+    font-family: "Oswald";
     padding: 4px;
 
 }
@@ -172,7 +191,7 @@ ul {
     }
 
     #gallery h2 {
-        grid: 1/-1;
+        grid-column: 1 / -1;
     }
 
     figure {
